@@ -1,0 +1,511 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #243447;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    background: #102a43;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,.12);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #f6c453;
+    color: #102a43;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.brand h2 {
+    font-size: 16px;
+    letter-spacing: .5px;
+}
+
+.brand small {
+    color: #cbd5e1;
+    font-size: 11px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-menu a:hover {
+    color: #f6c453;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    border: 0;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    min-height: 570px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600") center/cover no-repeat;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(9,31,53,.95), rgba(9,31,53,.55));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.hero-label, .section-label {
+    color: #d39d25;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #f6c453;
+}
+
+.hero p {
+    max-width: 600px;
+    color: #e2e8f0;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: #f6c453;
+    color: #102a43;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    opacity: .9;
+}
+
+/* INFO */
+.info-strip {
+    background: #f6c453;
+    padding: 25px 0;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.info-grid div {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-grid strong {
+    color: #102a43;
+    font-size: 14px;
+}
+
+.info-grid span {
+    font-size: 12px;
+    color: #4b5563;
+}
+
+/* SECTION */
+.section {
+    padding: 85px 0;
+}
+
+.section-light {
+    background: #f3f6fa;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2,
+.profile-text h2,
+.welcome-grid h2,
+.contact-content h2 {
+    color: #102a43;
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #718096;
+    font-size: 14px;
+}
+
+/* PROFIL */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.profile-image {
+    position: relative;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    padding: 15px;
+    background: rgba(16,42,67,.9);
+    color: white;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-caption span {
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.profile-text p,
+.welcome-grid p {
+    color: #68788a;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.text-link {
+    color: #b17a0d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* SAMBUTAN */
+.welcome-section {
+    padding: 75px 0;
+    background: #eaf0f6;
+}
+
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.welcome-grid h3 {
+    margin-top: 25px;
+    color: #102a43;
+    font-size: 15px;
+}
+
+.principal-placeholder {
+    min-height: 300px;
+    background: #d1dbe5;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: #536477;
+    font-weight: bold;
+}
+
+/* PROGRAM */
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.program-card,
+.news-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.program-card:hover,
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.program-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.program-placeholder {
+    height: 220px;
+    background: #dbe4ed;
+    display: grid;
+    place-items: center;
+    color: #536477;
+}
+
+.program-content,
+.news-content {
+    padding: 22px;
+}
+
+.program-number,
+.news-content span {
+    color: #b17a0d;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.program-content h3,
+.news-content h3 {
+    color: #102a43;
+    margin: 8px 0;
+    font-size: 19px;
+}
+
+.program-content p,
+.news-content p {
+    color: #718096;
+    font-size: 13px;
+}
+
+/* BERITA */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.news-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* GALERI */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* KONTAK */
+.contact-section {
+    padding: 70px 0;
+    text-align: center;
+    background: #eaf0f6;
+}
+
+.contact-content p {
+    color: #68788a;
+    margin: 10px auto;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 40px 0 20px;
+}
+
+.footer h3 {
+    letter-spacing: 1px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    margin: 8px 0 25px;
+    font-size: 13px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #38516b;
+    padding-top: 18px;
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        right: 0;
+        background: #102a43;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-grid,
+    .welcome-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .brand h2 {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-heading h2,
+    .profile-text h2,
+    .welcome-grid h2 {
+        font-size: 26px;
+    }
+
+    .program-grid,
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 140px;
+    }
+}
